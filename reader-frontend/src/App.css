@@ -1,0 +1,95 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #f4f5f7;
+  color: #222;
+}
+
+.app {
+  max-width: 900px;
+  margin: auto;
+  padding: 20px;
+}
+
+header {
+  background: #26364a;
+  color: white;
+  text-align: center;
+  padding: 35px;
+  border-radius: 10px;
+  margin-bottom: 30px;
+}
+
+.post-card,
+.full-post,
+.auth-section {
+  background: white;
+  padding: 24px;
+  margin-bottom: 20px;
+  border-radius: 10px;
+  box-shadow: 0 2px 8px #00000012;
+}
+
+.post-card h3,
+.full-post h2 {
+  color: #26364a;
+}
+
+.author {
+  color: #777;
+  font-size: 14px;
+}
+
+button {
+  background: #26364a;
+  color: white;
+  border: none;
+  padding: 10px 16px;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #405a78;
+}
+
+.auth-forms {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 25px;
+}
+
+form {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+input,
+textarea {
+  width: 100%;
+  padding: 12px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  font: inherit;
+}
+
+textarea {
+  min-height: 100px;
+}
+
+.comment {
+  border-left: 3px solid #26364a;
+  padding-left: 15px;
+  margin: 15px 0;
+}
+
+@media (max-width: 600px) {
+  .auth-forms {
+    grid-template-columns: 1fr;
+  }
+}
